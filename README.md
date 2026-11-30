@@ -21,6 +21,9 @@ I create small, focused applications that make everyday business data easier to 
 | [Catfish Farm Management System](https://github.com/canuhackij/catfish-farm-management-system) | Tracks stock, feed, growth, water readings, mortality, and farm finances in a responsive operations dashboard. | JavaScript, HTML, CSS |
 | [Small Business Profit Calculator](https://github.com/canuhackij/small-business-profit-calculator) · [Live demo](https://canuhackij.github.io/small-business-profit-calculator/) | Records sales and expenses and explains revenue, cost of goods sold, gross profit, net profit, and customer balances. | JavaScript, HTML, CSS |
 
+| [AfriSpeech QA](https://github.com/canuhackij/afri-speech-qa) | Audits speech annotation JSONL for schema and timestamp issues; includes clearly labeled synthetic examples. | Python |
+| [Batchlane](https://github.com/canuhackij/batchlane) | Runs asynchronous JavaScript tasks with bounded concurrency, stable result ordering, and cooperative cancellation. | JavaScript, Node.js |
+
 ## How I work
 
 - Start with a concrete user problem and make the key assumptions visible.
